@@ -1,6 +1,6 @@
 cask "overheard" do
-  version "0.4"
-  sha256 "ba4f6e9c26d00965893fc611cd32cf3a479d239fbada9ef6ba14ba12b7e0606c"
+  version "0.5"
+  sha256 "d3a8d64bb720a1084426538bf20a9cf6132c273498d02874e7e8379be42966c9"
 
   url "https://github.com/anonbeat1/overheard/releases/download/v#{version}/Overheard-#{version}.dmg"
   name "Overheard"
